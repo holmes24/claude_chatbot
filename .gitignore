@@ -1,0 +1,26 @@
+# Dependencies / builds
+node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local data and logs
+backend/data/
+*.log
+
+# Secrets - never commit
+.env
+backend/.env
+
+# Source material kept out of the repo (contains personal data / internal documentation)
+*.zip
+West_Bengal_Citizen_API_Integration_Documentation.docx
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
